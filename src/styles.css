@@ -1,0 +1,287 @@
+
+body {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #f9fafb 0%, #f1f5f9 100%);
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+
+main {
+  animation: fadeIn 0.4s ease-in;
+}
+
+
+header {
+  background: linear-gradient(90deg, #047857, #10b981);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.25s ease;
+}
+
+header a:hover {
+  opacity: 0.85;
+}
+
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card img:hover {
+  transform: scale(1.04);
+}
+
+.product-card-content {
+  padding: 1rem;
+}
+
+.product-card h3 {
+  font-size: 1.125rem;
+  color: #064e3b;
+  margin-bottom: 0.25rem;
+}
+
+.product-card .price {
+  color: #047857;
+  font-weight: 600;
+}
+
+.product-card .stock {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+
+button,
+a.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+button:hover,
+a.btn:hover {
+  transform: scale(1.03);
+}
+
+.btn-primary {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #059669;
+}
+
+.btn-outline {
+  border: 1px solid #10b981;
+  color: #047857;
+  background-color: transparent;
+}
+
+.btn-outline:hover {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+
+input,
+textarea,
+select {
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  width: 100%;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.5rem;
+}
+
+.featured-grid img {
+  width: 100%;
+  height: 90px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.featured-grid img:hover {
+  filter: brightness(0.9);
+  transform: scale(1.03);
+}
+
+
+.summary-card {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 1.25rem;
+}
+
+.summary-card h3 {
+  font-size: 1rem;
+  color: #065f46;
+  margin-bottom: 0.75rem;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.text-emerald-700 {
+  color: #047857;
+}
+
+.text-rose-600 {
+  color: #dc2626;
+}
+
+
+footer {
+  background-color: #ecfdf5;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #065f46;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@media (max-width: 992px) {
+  header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+
+  .featured-grid img {
+    height: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-card-content {
+    padding: 0.75rem;
+  }
+
+  .product-card h3 {
+    font-size: 1rem;
+  }
+
+  footer {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 576px) {
+  nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .product-card img {
+    height: 140px;
+  }
+
+  .featured-grid img {
+    height: 70px;
+  }
+
+  .container {
+    padding: 0.75rem;
+  }
+}
+
+.footer {
+  background-color: #6f4e37; 
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.2);
+}
